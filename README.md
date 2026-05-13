@@ -157,6 +157,3 @@ This project is licensed under the MIT License.
 GradePulse AI transforms academic data into actionable insights.
 
 **Predict smarter. Study better. Perform stronger. 🚀**
-GradePulse AI transforms academic data into actionable insights.
-
-**Predict smarter. Study better. Perform stronger. 🚀**
